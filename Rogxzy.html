@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COS PRACTICE</title>
+</head>
+<body>
+     <!-- SEMANTIC: header + nav -->
+  <header>
+    <h1>COS 107 HTML Practice</h1>
+    <nav>
+      <a href="#lists">Lists</a> |
+      <a href="#form">Form</a> |
+      <a href="#table">Table</a> |
+      <a href="#media">Media</a> |
+      <a href="#entities">Entities</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. LISTS -->
+    <section id="lists">
+      <h2>1. Lists</h2>
+
+      <h3>Ordered list</h3>
+      <ol>
+        <li>Revise HTML</li>
+        <li>Practice coding</li>
+        <li>Pass the exam</li>
+      </ol>
+
+      <h3>Unordered list (nested)</h3>
+      <ul>
+        <li>Fruits
+          <ul>
+            <li>Banana</li>
+            <li>Pineapple</li>
+          </ul>
+        </li>
+        <li>Snacks</li>
+      </ul>
+    </section>
+
+    <!-- 2. INTERNAL LINKING -->
+    <section id="linking">
+      <h2>2. Internal Linking</h2>
+      <p><a href="#secret">Jump to the password box</a></p>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <!-- 3, 4, 5. FORM -->
+    <section id="form">
+      <h2>3. Form</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Full name" required>
+        </p>
+        <p>
+          <label for="secret">Password:</label>
+          <input type="password" id="secret" name="secret">
+        </p>
+        <p>
+          <label for="dob">Date of birth:</label>
+          <input type="date" id="dob" name="dob">
+        </p>
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+        </p>
+
+        <!-- Dropdown -->
+        <p>
+          <label for="leader">Who is the best hero in my hero Academia?</label>
+          <select id="leader" name="leader">
+            <option value="">-- Choose --</option>
+            <option value="hakaris">All might</option>
+            <option value="likora">Midoriya</option>
+            <option value="kalokai">Bakugo</option>
+          </select>
+        </p>
+
+        <!-- Textarea -->
+        <p>
+          <label for="msg">Message:</label><br>
+          <textarea id="msg" name="msg" rows="4" cols="30"></textarea>
+        </p>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Clear">
+      </form>
+    </section>
+
+    <!-- 6. TABLE -->
+    <section id="table">
+      <h2>4. Table</h2>
+      <table border="1" cellpadding="6">
+        <caption>Weekly Timetable</caption>
+        <thead>
+          <tr><th>Day</th><th>Course</th><th>Time</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>COS 107</td><td>10:00</td></tr>
+          <tr><td>Tuesday</td><td>PHY 101</td><td>12:00</td></tr>
+          <tr><td colspan="3">Friday: No classes</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- IMAGE + AUDIO + VIDEO -->
+    <section id="media">
+      <h2>5. Media</h2>
+
+      <h3>Image</h3>
+      <figure>
+        <img src="1796424802610_Code_Python.jpeg" alt="Python code on a monitor with a glowing keyboard" width="300">
+        <figcaption>My photo</figcaption>
+      </figure>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+
+      <h3>Video</h3>
+      <video controls width="320">
+        <source src="clip.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+
+      <p><small>Put photo.jpg, song.mp3 and clip.mp4 in the same folder as this file.</small></p>
+    </section>
+
+    <!-- ENTITIES -->
+    <section id="entities">
+      <h2>6. Characters and Entities</h2>
+      <ul>
+        <li>Copyright: &copy; 2026</li>
+        <li>Registered: &reg;</li>
+        <li>Trademark: &trade;</li>
+        <li>Naira: &#8358;5,000</li>
+        <li>Dollar: &#36;1000</li>
+        <li>Pound: &pound; | Euro: &euro; | Yen: &yen;</li>
+        <li>Rogxzy &amp; Mazzy</li>
+        <li>Show a tag as text: &lt;p&gt;</li>
+        <li>Extra&nbsp;&nbsp;&nbsp;spaces</li>
+      </ul>
+    </section>
+
+    <aside>
+      <p>Tip: semantic tags describe their meaning, unlike &lt;div&gt;.</p>
+    </aside>
+
+  </main>
+
+  <footer>
+    <p><a href="#top">Back to top</a></p>
+    <p>&copy; 2026 Drax &reg; All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
